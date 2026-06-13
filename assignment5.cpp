@@ -294,4 +294,4 @@ int main()
 // Infinite loop prevention: The amortization while loop reduces remainingBalance each iteration and breaks when the loan is paid off.
 // Division by zero: Loan amount is validated positive before any division by loanAmount occurs.
 // Software patches: The final payment is handled by adjusting principal and ending balance instead of patching later.
-// Semicolon after loop header: I avoided "while (...) ;" and "for (...) ;" by checking the loop headers visually.
+// Semicolon after loop header: I avoided "while (...) ;" and "for (...) ;" by checking the loop headers visually. 
